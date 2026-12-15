@@ -131,6 +131,11 @@
       description: "AI app builder that turns chat prompts into full-stack web apps.",
       about: "Lovable is an AI app builder: describe what you want in chat and it generates a full-stack web app you can refine, deploy and sync to GitHub. Paid plans add custom domains and more monthly credits.",
       tags: ["App builder", "No-code", "Prototyping", "Full-stack"] },
+    { slug: "bolt", name: "Bolt", category: "AI Tools", subcategory: "AI App Builders", pricing: "Freemium", startingPrice: "$25/mo",
+      mark: "B", bg: '#EEF2FF', fg: '#3730A3', url: "https://bolt.new/", verified: '2026-12-15',
+      description: "Browser-based AI app builder that generates and runs full-stack web apps.",
+      about: "Bolt (bolt.new, by StackBlitz) is an AI app builder that runs a full-stack development environment in the browser, generating, editing and deploying apps from chat prompts. It is priced by tokens, with a free tier and paid plans that add larger monthly token allowances.",
+      tags: ["App builder", "Full-stack", "Prototyping", "Browser IDE"] },
     { slug: "canva", name: "Canva", category: "Design", subcategory: "Graphic Design", pricing: "Freemium", startingPrice: "$12/mo (yearly)",
       mark: "C", bg: '#E8F7FA', fg: '#0E7C91', url: "https://www.canva.com/", verified: '2026-11-18',
       description: "Online design platform with templates for social, presentations, video and print.",
@@ -473,6 +478,15 @@
         'Miro is a whiteboard for brainstorming and planning; Figma is a UI design tool with prototyping and dev handoff.',
         'Miro has 7,000+ templates for business frameworks and workshops; Figma has components, variants and design systems.',
         'FigJam (simple whiteboard) is included free with Figma; Miro has no native UI design capabilities.'
+      ] },
+    { slug: 'lovable-vs-bolt', a: 'lovable', b: 'bolt', category: 'AI Tools', title: 'Lovable vs Bolt',
+      subtitle: 'AI app builders: visual vs browser IDE',
+      fitA: 'You want a full-stack app generated from chat with a managed backend, aimed at non-technical builders, from $21/mo (yearly).',
+      fitB: 'You want a browser-based AI builder with framework flexibility and token-based pricing, from $25/mo.',
+      differences: [
+        'Lovable is built for non-technical users with visual edits and a managed backend; Bolt is a browser IDE aimed at developers who want more control.',
+        'Lovable is priced by credits per workspace with unlimited users; Bolt is metered by tokens, with Pro for individuals and Teams per member.',
+        'Both generate full-stack apps and sync to GitHub; Lovable leans visual and conversational, Bolt leans code-first.'
       ] }
   ];
 

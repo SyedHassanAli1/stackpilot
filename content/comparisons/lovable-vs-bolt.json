@@ -1,0 +1,93 @@
+{
+  "slug": "lovable-vs-bolt",
+  "verified": "2026-12-15",
+  "seoTitle": "Lovable vs Bolt: Features, Pricing & Differences",
+  "metaDescription": "Lovable vs Bolt compared side by side: two leading AI app builders, visual and conversational vs browser IDE, full-stack output, backend, credits vs tokens pricing and free plans, checked against official sources.",
+  "intro": [
+    "Lovable and Bolt are two of the most compared AI app builders of the vibe-coding era: both turn a chat prompt into a working full-stack web app. The difference is who they are built for. Lovable leans visual and conversational, with a managed backend, aimed at people who want an app without living in code. Bolt, at bolt.new from StackBlitz, runs a full development environment in the browser and gives you the code to edit directly, which suits developers who want more framework control.",
+    "Both have free tiers. Lovable is priced by credits per workspace, with paid plans from $21 per month billed yearly ($25 monthly) and unlimited members. Bolt is metered by tokens, with Pro at $25 per month for a monthly token allowance. The core trade-off: Lovable smooths the path for non-technical builders, while Bolt gives developers an in-browser IDE and raw access to the generated code."
+  ],
+  "chooseA": [
+    "You are a non-technical founder or builder who wants an app without working in code.",
+    "You want visual editing and a managed backend with authentication and a database built in.",
+    "You want pricing that covers unlimited team members on one plan.",
+    "You value a guided, conversational flow with a pre-publish security scan."
+  ],
+  "chooseB": [
+    "You are a developer who wants to see and edit the generated code directly.",
+    "You want a full dev environment in the browser with no local setup.",
+    "You want flexibility across modern frameworks rather than one fixed stack.",
+    "You prefer token-based pricing and generous monthly allowances for heavy building."
+  ],
+  "glance": [
+    { "label": "Maker", "a": "Lovable (Stockholm)", "b": "StackBlitz (bolt.new)" },
+    { "label": "Style", "a": "Visual and conversational builder", "b": "Browser-based dev environment (IDE)" },
+    { "label": "Best for", "a": "Non-technical founders, fast MVPs", "b": "Developers wanting framework control" },
+    { "label": "Default output", "a": "Full-stack React app with Supabase backend", "b": "Full-stack app across modern frameworks" },
+    { "label": "Backend", "a": "Managed (Lovable Cloud)", "b": "Managed backend paths; more wiring yourself" },
+    { "label": "Edit the code", "a": "On paid plans", "b": "Yes, directly in the browser IDE" },
+    { "label": "Free plan", "a": "5 daily credits, up to 30/mo", "b": "1M tokens/mo, 300K/day cap" },
+    { "label": "Starting paid price", "a": "$21/mo (yearly)", "b": "$25/mo" },
+    { "label": "Pricing model", "a": "Credits per workspace, unlimited users", "b": "Tokens; Pro individual, Teams per member" },
+    { "label": "GitHub sync", "a": "Yes", "b": "Yes" },
+    { "label": "Pre-publish security scan", "a": "Mandatory", "b": "Manual" }
+  ],
+  "differences": [
+    {
+      "title": "Who it is built for",
+      "text": "This is the main split. Lovable is designed for non-technical users: you build mostly through chat and visual edits, and it hides most of the plumbing. Bolt is a browser IDE aimed at developers, where generating code is the start and you are expected to read and edit it. If you do not want to touch code, Lovable is the smoother path; if you are a developer who wants control, Bolt fits better."
+    },
+    {
+      "title": "How you build",
+      "text": "Lovable centres on a conversational flow with visual editing layered on top, so you adjust layouts and styles without writing code. Bolt gives you a full development environment running in the browser on StackBlitz WebContainers, with the project files and terminal right there. Lovable optimises for getting a result; Bolt optimises for working in the project like a developer would."
+    },
+    {
+      "title": "Backend and output",
+      "text": "Lovable generates a full-stack app with a managed backend through Lovable Cloud, including authentication and a database, typically a React front end with Supabase. Bolt scaffolds full-stack apps across modern frameworks and can wire up backends too, but leaves more of that setup in your hands. For a batteries-included backend, Lovable does more for you; for framework choice, Bolt is more flexible."
+    },
+    {
+      "title": "Pricing model",
+      "text": "The two meter usage differently. Lovable charges by credits tied to a workspace, with unlimited members, so a whole team can share one plan. Bolt sells a monthly token allowance, with Pro aimed at individuals and Teams priced per member. In both, costs rise with how much you build and debug, and failed attempts still consume usage. For a solo builder the entry prices are close; for a team, Lovable's per-workspace model and Bolt's per-member model pull in different directions."
+    },
+    {
+      "title": "Code control and scaling",
+      "text": "Bolt gives you direct access to the generated code in a real IDE, which makes it easier to steer complex logic and keep working as the project grows. Lovable lets you edit code on paid plans and sync to GitHub, but more of the work happens through prompts and visual edits. Both can produce large, monolithic files that need refactoring as an app grows, so neither removes the need for engineering judgement on bigger projects."
+    },
+    {
+      "title": "Guardrails and security",
+      "text": "Lovable runs a mandatory security scan before you publish, which adds a safety net for non-technical builders. Bolt's security checks are manual, leaving more responsibility with the builder. As with any AI-generated app, both warrant review before anything goes to production, but Lovable enforces more of that step by default."
+    }
+  ],
+  "similarities": [
+    "Both turn natural-language prompts into full-stack web apps",
+    "Both have a free tier to start without paying",
+    "Both sync to GitHub so you keep the code",
+    "Both are usage-metered (credits or tokens), and cost rises with complexity",
+    "Both came out of the 2026 vibe-coding wave of AI app builders",
+    "Both deploy and host the apps you build"
+  ],
+  "faq": [
+    {
+      "q": "Which is better for non-coders?",
+      "a": "Lovable. It is built for people who do not write code, with a conversational flow, visual editing and a managed backend, plus a pre-publish security scan. Bolt assumes you are comfortable reading and editing code in a browser IDE."
+    },
+    {
+      "q": "Which is better for developers?",
+      "a": "Bolt, in most cases. It is a full development environment in the browser, gives you direct access to the generated code, and offers more framework flexibility, which makes complex and growing projects easier to steer than a more guided tool."
+    },
+    {
+      "q": "Can you use both together?",
+      "a": "Yes. Some builders start a project in whichever tool gets them going fastest, sync it to GitHub, and continue in the other, or in a full code editor. Both keeping the code in GitHub makes moving between them practical."
+    },
+    {
+      "q": "Which is cheaper?",
+      "a": "The entry prices are close: Lovable Pro is $21/mo billed yearly ($25 monthly) and Bolt Pro is $25/mo. They meter differently, though, so the real cost depends on usage, team size and how much debugging a project needs, and heavy use of either can raise the bill."
+    }
+  ],
+  "sources": [
+    { "label": "Lovable - Pricing", "url": "https://lovable.dev/pricing" },
+    { "label": "Bolt - Pricing", "url": "https://bolt.new/pricing" },
+    { "label": "Lovable Docs - Subscription plans", "url": "https://docs.lovable.dev/introduction/subscription-plans" },
+    { "label": "HostAdvice - Lovable vs Bolt vs v0 (2026)", "url": "https://hostadvice.com/ai-app-builders/lovable-vs-bolt-vs-vervel-v0/" }
+  ]
+}

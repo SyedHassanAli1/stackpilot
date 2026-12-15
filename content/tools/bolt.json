@@ -1,0 +1,99 @@
+{
+  "slug": "bolt",
+  "verified": "2026-12-15",
+  "seoTitle": "Bolt: Features, Pricing & Alternatives",
+  "metaDescription": "Bolt (bolt.new) is a browser-based AI app builder from StackBlitz that generates, runs and deploys full-stack web apps from prompts. See its features, Free, Pro, Teams and Enterprise pricing, strengths, limitations and alternatives.",
+  "overview": [
+    "Bolt, at bolt.new, is an AI app builder from StackBlitz. It runs a full development environment in your browser, so you describe an app in chat and Bolt generates, runs and lets you edit a full-stack web app, then deploys it, without any local setup.",
+    "Bolt is metered by tokens rather than seats or credits. Every plan includes a monthly token allowance, and tokens are consumed as Bolt reads your project, plans changes and writes code. A free tier lets you try it, and paid plans add much larger monthly token allowances with rollover."
+  ],
+  "features": [
+    {
+      "title": "Prompt to full-stack app",
+      "text": "Describe an app in chat and Bolt scaffolds a working full-stack project across modern frameworks."
+    },
+    {
+      "title": "In-browser dev environment",
+      "text": "A full IDE runs in the browser on StackBlitz WebContainers, so there is nothing to install."
+    },
+    {
+      "title": "Edit the code directly",
+      "text": "Open and change the generated code yourself, not just through prompts."
+    },
+    {
+      "title": "One-click deploy and hosting",
+      "text": "Publish and host the app, with integrations such as Netlify."
+    },
+    {
+      "title": "Framework flexibility",
+      "text": "Works across modern web frameworks rather than a single stack."
+    },
+    {
+      "title": "Token-based usage",
+      "text": "A monthly token allowance meters AI work; paid plans add rollover and larger tiers."
+    }
+  ],
+  "useCases": [
+    "Rapid prototypes and MVPs in the browser",
+    "Hackathon and throwaway builds",
+    "Developers who want framework choice with AI scaffolding",
+    "Trying an idea end to end without local setup",
+    "Shipping small full-stack web apps quickly"
+  ],
+  "strengths": [
+    "Full development environment runs entirely in the browser.",
+    "Generous token allowances and framework flexibility.",
+    "You can edit the generated code directly, not only prompt it.",
+    "Free tier available, with paid tokens rolling over for up to two months."
+  ],
+  "limitations": [
+    "Token use can rise fast on complex projects, and failed attempts still spend tokens.",
+    "Leans toward developers; less guided than tools built for non-technical users.",
+    "Generated projects can become monolithic and need refactoring as they grow.",
+    "Pre-publish security checks are manual rather than enforced."
+  ],
+  "pricing": {
+    "summary": "Free plan available. Paid plans are metered by a monthly token allowance, not by seats. Pro scales through larger token tiers, and unused paid-plan tokens roll over for up to two months. Yearly billing is discounted. Prices exclude tax.",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0",
+        "note": "1M tokens/mo · 300K tokens/day cap · public and private projects · hosting"
+      },
+      {
+        "name": "Pro",
+        "price": "$25/mo",
+        "note": "10M tokens · no daily cap · two-month rollover · larger token tiers available"
+      },
+      {
+        "name": "Teams",
+        "price": "$30/member/mo",
+        "note": "10M tokens per member · team collaboration"
+      },
+      {
+        "name": "Enterprise",
+        "price": "Custom",
+        "note": "SSO, SCIM, audit logs, dedicated support"
+      }
+    ],
+    "source": "https://bolt.new/pricing"
+  },
+  "platforms": [
+    "Web browser"
+  ],
+  "alternatives": [
+    "lovable",
+    "framer",
+    "webflow"
+  ],
+  "sources": [
+    {
+      "label": "Bolt - Pricing",
+      "url": "https://bolt.new/pricing"
+    },
+    {
+      "label": "Bolt Support - Tokens",
+      "url": "https://support.bolt.new/account-and-subscription/tokens"
+    }
+  ]
+}
